@@ -1,0 +1,157 @@
+---
+kurs: "Lineare Algebra und Geometrie"
+kurs-kuerzel: "lag"
+dozenten: "D. Adams, C. Blanc, R. Burkhardt, L. Di Caro"
+semester: "FS 2026"
+blatt-nr: 2
+topic: "Lineare Gleichungssysteme und Mathematik mit Python"
+format: uebungsblatt-typst
+---
+
+## Aufgabe 1.
+
+Lösen Sie das Gleichungssystem
+
+$$
+\begin{cases}
+2x + 3y - 4z = -5 \\
+3x - 5y + 2z = 4 \\
+4x + y - 2z = 5
+\end{cases}
+$$
+
+indem Sie die erweiterte Koeffizientenmatrix mithilfe des Gauss-Algorithmus auf die Zeilenstufenform bringen.
+
+## Aufgabe 2.
+
+Formen Sie die folgenden Matrizen in die reduzierte Zeilenstufenform um.
+
+```{=typst}
+#teilaufgaben(cols: 3, gutter: 1.5em,
+  [(a) $ mat(1, -2, 3, -1; 2, -1, 2, 2; 3, 1, 2, 3) $],
+  [(b) $ mat(0, 1, 3, -2; 2, 1, -4, 3; 2, 3, 2, -1) $],
+  [(c) $ mat(1, 3, -1, 2; 0, 11, -5, 3; 2, -5, 3, 1; 4, 1, 1, 5) $],
+)
+```
+
+## Aufgabe 3.
+
+Bestimmen Sie die Lösungsmengen der folgenden linearen Gleichungssysteme. Bringen Sie dabei
+die erweiterte Koeffizientenmatrix auf die reduzierte Zeilenstufenform.
+
+```{=typst}
+#teilaufgaben(cols: 2, gutter: 3em,
+  [
+    (a)
+    $ cases(2x + y - 3z = 5, 3x - 2y + 2z = 5, 5x - 3y - z = 16) $
+
+    (b)
+    $ cases(2x + 3y - 2z = 5, x - 2y + 3z = 2, 4x - y + 4z = 1) $
+  ],
+  [
+    (c)
+    $ cases(x + 2y + 3z = 3, 2x + 3y + 8z = 4, 3x + 2y + 17z = 1) $
+  ],
+)
+```
+
+## Aufgabe 4.
+
+Im Übungsblatt 1 haben Sie die Zeilenstufenform der folgenden Matrizen berechnet. Bestimmen
+Sie nun den Rang dieser Matrizen.
+
+```{=typst}
+#teilaufgaben(cols: 3, gutter: 1.5em, breakable: false,
+  [
+    (a) $ mat(1, 2, 3; 2, 3, 4) $
+
+    (b) $ mat(1, 2, 3; 4, 5, 6; 7, 8, 9) $
+
+    (c) $ mat(1, 2, 3; 2, 4, 6) $
+  ],
+  [
+    (d) $ mat(1, 0, 3; 1, 2, -1; 1, 1, 1; 1, 0, 3) $
+  ],
+  [
+    (e) $ mat(1, 0, -1, 1; 2, 3, 1, 5; 3, 2, -1, 6; 0, 5, 5, 5) $
+
+    (f) $ mat(1, 5, 4, 1, 6; 5, 11, 8, 2, 13; 3, 13, 11, 2, 15; -1, 1, 1, 1, 1; 3, 10, 8, 2, 12) $
+  ],
+)
+```
+
+## Aufgabe 5.
+
+Bestimmen Sie die Werte von $k$ derart, dass die folgenden linearen Gleichungssysteme eine
+eindeutige Lösung, unendlich viele Lösungen bzw. keine Lösungen haben.
+
+```{=typst}
+#teilaufgaben(cols: 2, gutter: 3em,
+  [
+    (a)
+    $ cases(-k x + y = 0, x - k y = 0) $
+
+    (b)
+    $ cases(k x + y + z = 1, x + k y + z = 1, x + y + k z = 1) $
+  ],
+  [
+    (c)
+    $ cases(x - 3z = -3, 2x + k y - z = -2, x + 2y + k z = 1) $
+  ],
+)
+```
+
+## ⋆Aufgabe 6.
+
+Drei Punkte der Ebene, die nicht auf einer Geraden liegen, bestimmen einen Kreis (Gleichung
+$a(x^2 + y^2) + bx + cy = 1$). Bestimmen Sie die Kreisgleichung des Kreises durch die drei
+Punkte $A(1|1)$, $B(4|12)$ und $C(3|-3)$.
+
+## Aufgabe 9 (freiwillig).
+
+Für den Fall, dass Sie sich noch nicht oder sehr wenig mit den Datentypen, Operatoren und
+Kontrollstrukturen von Python auskennen, stellen wir Ihnen `Python_Einfuehrung.ipynb` als
+Jupyter-Notebook im Python-Directory auf dem AD zur Verfügung. Die entsprechenden Lösungen
+finden Sie in `Loesung_Python_Einfuehrung.ipynb`.
+
+## Aufgabe 10 (freiwillig).
+
+Speichern Sie die Matrix
+
+$$A = \begin{pmatrix} 1 & -2 & 3 & -1 \\ 2 & -1 & 2 & 2 \\ 3 & 1 & 2 & 3 \end{pmatrix}$$
+
+aus Aufgabe 2a) als numpy-Matrix. Geben Sie folgende Teile der Matrix aus, indem Sie die Matrix
+geeignet indizieren:
+
+- die ganze Matrix
+- die zweite Zeile
+- die dritte Spalte
+- das Element $A_{24}$
+- die Matrix ohne die letzte Zeile
+
+**Hinweis:** In der Mathematik beginnen wir beim Zählen der Matrix-Indices jeweils mit 1,
+Python und damit auch Numpy starten jedoch bei 0.
+
+## Aufgabe 12 (freiwillig).
+
+Wie Sie gelernt haben, baut der Gauss-Algorithmus auf den drei folgenden elementaren
+Zeilenumformungen auf:
+
+1. Multiplikation einer Zeile mit einem Skalar
+2. Vertauschen zweier Zeilen
+3. Addition eines Vielfachen einer Zeile zu einer anderen
+
+Vervollständigen Sie dazu zuerst die drei folgenden Funktionsgerüste:
+
+```python
+def skalare_multiplikation(M, zeile, skalar):
+    """
+    Multipliziert die Zeile <zeile> der Matrix M mit dem
+    Wert <skalar> und gibt das Resultat zurueck.
+    """
+    M = M.copy()
+
+    # IHR CODE STARTET HIER
+
+    # IHR CODE ENDET HIER
+```
